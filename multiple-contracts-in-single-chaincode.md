@@ -7,7 +7,11 @@ For code split
 - function name adjustment due to contract namespace: `<contract name>:<function name>`
 
 ## nodejs
-common libs for contract-api
+common libs
 - [source code](https://github.com/davidkhala/fabric-common-chaincode-node/tree/master/contract-api)
 - [wiki](https://github.com/davidkhala/fabric-common-chaincode-node/wiki)
 ## Go
+common libs
+- [source code](https://github.com/davidkhala/fabric-common-chaincode-golang/tree/master/contract-api)
+
+
