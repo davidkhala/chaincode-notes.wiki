@@ -1,0 +1,1 @@
+- chaincode package identifier is `${package label}:${hash of the package with nonce}`
