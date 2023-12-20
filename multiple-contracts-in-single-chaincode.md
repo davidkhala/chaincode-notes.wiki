@@ -4,4 +4,4 @@ For code split
 - The only affected part due to contract source code division is `fcn` (function name).
 
 # How
-- function name adjustment due to contract namespace: <contract name>:<function name>
+- function name adjustment due to contract namespace: `<contract name>:<function name>`
