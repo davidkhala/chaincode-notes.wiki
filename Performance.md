@@ -1,0 +1,1 @@
+- nodejs chaincode take longer time in install chaincode compared to golang chaincode
