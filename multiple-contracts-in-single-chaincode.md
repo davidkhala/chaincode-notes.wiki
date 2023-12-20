@@ -5,3 +5,6 @@ For code split
 
 # How
 - function name adjustment due to contract namespace: `<contract name>:<function name>`
+
+## nodejs
+[common libs for contract-api](https://github.com/davidkhala/fabric-common-chaincode-node/tree/master/contract-api)
