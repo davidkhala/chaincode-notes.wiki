@@ -1,0 +1,1 @@
+- transient map context keep persistent in cross chaincode call. It means both the caller and the called chaincode get the same context
