@@ -1,0 +1,1 @@
+- chaincode name is not a secret, we can use combination of discovery service and query chaincode installed on peer to get them all
